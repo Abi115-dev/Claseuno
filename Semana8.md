@@ -1,13 +1,22 @@
-# CLASE NUMERO UNO
-## ESTA ES LA CLASE UNO CON EL PROFE PEREZ
-### HOLA
-#### HOLA
-##### HOLA
+# YO EN 10 AÑOS 
+## **¿QUIEN SERÉ?** 
+#### Me imagino como alguien profesional independiente y orgullosa de todo lo que he conseguido.
 
-TEXTO NORMAL **negrita** 
-*cursiva* texto normal
+## ***MI VIDA PROFESIONAL*** 
+- Haber terminado mis estudios
+- Tener un buen trabajo 
+- Tener nuevas oportunidades y seguir creciendo 
+![alt text](image.png)
 
-- hola
-- HOLA
+## *MIS SUEÑOS PERSONALES* 
+- Tener mi propia casa
+- Conocer nuevos paises
+- Ayudar a mi familia
+- Disfrutar cada logro 
+- Regresar al Futbol
+![alt text](image-1.png)
 
-![elefante](imagenes\image.png)
+## ~~MI FELICIDAD~~
+Me veo disfrutando de mi vida, compartiendo momentos especiales con las personas que quiero.
+
+![alt text](image2.png)
