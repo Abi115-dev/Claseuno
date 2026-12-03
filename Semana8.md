@@ -10,4 +10,4 @@ TEXTO NORMAL **negrita**
 - hola
 - HOLA
 
-![alt text](imagenes\image.png)
+![elefante](imagenes\image.png)
