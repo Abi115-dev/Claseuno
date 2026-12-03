@@ -6,7 +6,7 @@
 - Haber terminado mis estudios
 - Tener un buen trabajo 
 - Tener nuevas oportunidades y seguir creciendo 
-![alt text](image.png)
+![alt text](imagenes/image3.png)
 
 ## *MIS SUEÑOS PERSONALES* 
 - Tener mi propia casa
@@ -14,9 +14,9 @@
 - Ayudar a mi familia
 - Disfrutar cada logro 
 - Regresar al Futbol
-![alt text](image-1.png)
+![alt text](imagenes/image-1.png)
 
 ## ~~MI FELICIDAD~~
 Me veo disfrutando de mi vida, compartiendo momentos especiales con las personas que quiero.
 
-![alt text](image2.png)
+![alt text](imagenes/image2.png)
